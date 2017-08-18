@@ -11,7 +11,7 @@
 | Disney's Aladdin | Untested | |
 | Alex Kidd BMX Trial | Untested | |
 | Alex Kidd: High-Tech World | Untested | |
-| Alex Kidd in Miracle World | Untested | |
+| Alex Kidd in Miracle World | Playable | Leftmost black border on title screen is chopped off |
 | Alex Kidd in Shinobi World | Untested | |
 | Alex Kidd: The Lost Stars | Untested | |
 | ALF | Untested | |
@@ -53,7 +53,7 @@
 | Captain Silver | Untested | |
 | Casino Games | Untested | |
 | Castelo Rá-Tim-Bum | Untested | |
-| Castle of Illusion Starring Mickey Mouse | Untested | |
+| Castle of Illusion Starring Mickey Mouse | Playable | Flipped sprites do not render correctly |
 | Champions of Europe | Untested | |
 | Championship Hockey | Untested | |
 | Chase H.Q. | Untested | |
@@ -260,11 +260,11 @@
 | Snail Maze | Untested | |
 | Solomon no Kagi - Oujo Rihita no Namida | Untested | |
 | Sonic Blast | Untested | |
-| Sonic Chaos | Untested | |
+| Sonic Chaos | Playable | |
 | Sonic Edusoft | Untested | |
 | Sonic the Hedgehog Spinball | Untested | |
-| Sonic the Hedgehog | Untested | |
-| Sonic the Hedgehog 2 | Untested | |
+| Sonic the Hedgehog | Playable | Corrupted graphics on the map screen |
+| Sonic the Hedgehog 2 | Unplayable | Jumps from the title screen straight to the game-over screen |
 | Sonic Triple Trouble | Untested | |
 | Space Gun | Untested | |
 | Space Harrier | Untested | |
@@ -324,9 +324,9 @@
 | Wimbledon 2 | Untested | |
 | Winter Olympics: Lillehammer 94 | Untested | |
 | Wolfchild | Untested | |
-| Wonder Boy | Untested | |
+| Wonder Boy | Unplayable | Gravity doesn't work, character gets stuck in the sky |
 | Wonder Boy in Monster Land | Untested | |
-| Wonder Boy III: The Dragon's Trap | Untested | |
+| Wonder Boy III: The Dragon's Trap | Playable | |
 | Wonder Boy in Monster World | Untested | |
 | Woody Pop | Untested | |
 | World Class Leader Board | Untested | |
