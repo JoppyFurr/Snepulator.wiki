@@ -1,11 +1,10 @@
 | Game | Status | Comments |
 |------|--------|----------|
-| 20 em 1 | Untested | |
-| 4 Pak All Action | Untested | |
-| Ace of Aces | Untested | |
-| Action Fighter | Untested | |
-| Addams Family, The | Untested | |
-| Aerial Assault | Untested | |
+| 20 em 1 | Playable | |
+| Ace of Aces | Unplayable | Locks up at BIOS SEGA logo |
+| Action Fighter | Playable | Graphical glitches |
+| Addams Family, The | Playable | |
+| Aerial Assault | Playable | |
 | After Burner | Untested | |
 | Air Rescue | Untested | |
 | Disney's Aladdin | Untested | |
