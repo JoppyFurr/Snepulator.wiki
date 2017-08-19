@@ -5,9 +5,9 @@
 | Action Fighter | Playable | Graphical glitches |
 | Addams Family, The | Playable | |
 | Aerial Assault | Playable | |
-| After Burner | Untested | |
-| Air Rescue | Untested | |
-| Disney's Aladdin | Untested | |
+| After Burner | Unplayable | BIOS just starts Alex Kidd instead |
+| Air Rescue | Unplayable | Hits an un-implemented instruction when starting a game |
+| Disney's Aladdin | Unplayable | Hits an un-implemented instruction when starting a game |
 | Alex Kidd BMX Trial | Untested | |
 | Alex Kidd: High-Tech World | Untested | |
 | Alex Kidd in Miracle World | Playable | Leftmost black border on title screen is chopped off |
