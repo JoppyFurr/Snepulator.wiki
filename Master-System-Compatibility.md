@@ -1,3 +1,5 @@
+Note: Games have only been tested for a couple minutes each.
+
 | Game | Status | Comments |
 |------|--------|----------|
 | 20 em 1 | Playable | |
@@ -8,20 +10,20 @@
 | After Burner | Unplayable | BIOS just starts Alex Kidd instead |
 | Air Rescue | Unplayable | Hits an un-implemented instruction when starting a game |
 | Disney's Aladdin | Unplayable | Hits an un-implemented instruction when starting a game |
-| Alex Kidd BMX Trial | Untested | |
-| Alex Kidd: High-Tech World | Untested | |
+| Alex Kidd BMX Trial | Unplayable | Can't get past tile screen |
+| Alex Kidd: High-Tech World | Playable | Minor graphical glitches |
 | Alex Kidd in Miracle World | Playable | Leftmost black border on title screen is chopped off |
-| Alex Kidd in Shinobi World | Untested | |
-| Alex Kidd: The Lost Stars | Untested | |
-| ALF | Untested | |
-| Alien³ | Untested | |
-| Alien Storm | Untested | |
-| Alien Syndrome | Untested | |
-| Altered Beast | Untested | |
-| Andre Agassi Tennis | Untested | |
-| Arcade Smash Hits | Untested | |
-| Argos no Juujiken | Untested | |
-| Ariel the Little Mermaid | Untested | |
+| Alex Kidd in Shinobi World | Playable | Flipped sprites do not render correctly |
+| Alex Kidd: The Lost Stars | Playable | Bad audio |
+| ALF | Unplayable | No collision detection |
+| Alien³ | Unplayable | Black screen |
+| Alien Storm | Unplayable | BIOS just starts Alex Kidd instead |
+| Alien Syndrome | Unplayable | BIOS just starts Alex Kidd instead |
+| Altered Beast | Untested | BIOS just starts Alex Kidd instead |
+| Andre Agassi Tennis | Playable | |
+| Arcade Smash Hits | Unplayable | Black screen |
+| Argos no Juujiken | Unplayable | BIOS just starts Alex Kidd instead |
+| Ariel the Little Mermaid | Unplayable | Hits un-implemented instruction |
 | Assault City | Untested | |
 | Asterix | Untested | |
 | Asterix and the Great Rescue | Untested | |
