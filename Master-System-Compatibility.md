@@ -23,15 +23,14 @@ Note: Games have only been tested for a couple minutes each.
 | Andre Agassi Tennis | Playable | |
 | Arcade Smash Hits | Unplayable | Black screen |
 | Argos no Juujiken | Unplayable | BIOS just starts Alex Kidd instead |
-| Ariel the Little Mermaid | Unplayable | Hits un-implemented instruction |
-| Assault City | Untested | |
-| Asterix | Untested | |
-| Asterix and the Great Rescue | Untested | |
-| Asterix and the Secret Mission | Untested | |
-| Astro Warrior | Untested | |
-| Astro Warrior | Untested | |
+| Ariel the Little Mermaid | Playable | |
+| Assault City | Playable | No light-gun support |
+| Asterix | Playable | |
+| Asterix and the Great Rescue | Unplayable | Mostly black screen with a few lit pixels |
+| Asterix and the Secret Mission | Playable | |
+| Astro Warrior | Playable | |
 | Ayrton Senna's Super Monaco GP II | Untested | |
-| Aztec Adventure | Untested | |
+| Aztec Adventure | Unplayable | Hits un-implemented instruction |
 | Back to the Future II | Untested | |
 | Back to the Future III | Untested | |
 | Baku Baku Animal | Untested | |
@@ -208,7 +207,7 @@ Note: Games have only been tested for a couple minutes each.
 | PGA Tour Golf | Untested | |
 | Phantasy Star | Untested | |
 | Pit-Fighter | Untested | |
-| Pit Pot | Untested | |
+| Pit Pot | Playable | Flipped sprites do not render correctly |
 | Populous | Untested | |
 | Porkpolis | Untested | |
 | Poseidon Wars 3-D | Untested | |
