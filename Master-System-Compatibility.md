@@ -258,7 +258,7 @@ Note: Games have only been tested for a couple minutes each.
 | Smurfs 2, The: Travel the World | Untested | |
 | Snail Maze | Untested | |
 | Solomon no Kagi - Oujo Rihita no Namida | Untested | |
-| Sonic Blast | Untested | |
+| Sonic Blast | Playable | |
 | Sonic Chaos | Playable | |
 | Sonic Edusoft | Untested | |
 | Sonic the Hedgehog Spinball | Untested | |
