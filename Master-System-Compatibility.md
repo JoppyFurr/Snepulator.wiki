@@ -47,8 +47,8 @@ Note: Games have only been tested for a couple minutes each.
 | Bram Stoker's Dracula | Untested | |
 | Bread and Butter | Untested | |
 | Bubble Bobble | Playable | Graphical glitches |
-| Buggy Run | Untested | |
-| California Games | Untested | |
+| Buggy Run | Playable | |
+| California Games | Unplayable | Un-implemented instruction + horrid sound |
 | California Games 2 | Untested | |
 | Captain Silver | Untested | |
 | Casino Games | Untested | |
@@ -58,7 +58,7 @@ Note: Games have only been tested for a couple minutes each.
 | Championship Hockey | Untested | |
 | Chase H.Q. | Untested | |
 | Cheese Cat-Astrophe Starring Speedy Gonzales | Untested | |
-| Choplifter | Untested | |
+| Choplifter | Playable | |
 | Chuck Rock | Untested | |
 | Chuck Rock II: Son of Chuck | Untested | |
 | Cloud Master | Untested | |
@@ -83,13 +83,13 @@ Note: Games have only been tested for a couple minutes each.
 | Double Dragon | Untested | |
 | Double Hawk | Untested | |
 | Dr. Hello | Untested | |
-| Dr. Robotnik's Mean Bean Machine | Untested | |
+| Dr. Robotnik's Mean Bean Machine | Unplayable | Significant graphical glitches |
 | Dragon: The Bruce Lee Story | Untested | |
 | Dragon Crystal | Untested | |
 | Dynamite Duke | Untested | |
 | Dynamite Dux | Untested | |
 | Dynamite Headdy | Untested | |
-| Earthworm Jim | Untested | |
+| Earthworm Jim | Unplayable | Un-implemented instruction |
 | Ecco the Dolphin | Untested | |
 | Ecco: The Tides of Time | Untested | |
 | Enduro Racer | Untested | |
@@ -115,10 +115,10 @@ Note: Games have only been tested for a couple minutes each.
 | George Foreman's KO Boxing | Untested | |
 | Ghost House | Untested | |
 | Ghostbusters | Untested | |
-| Ghouls 'n Ghosts | Untested | |
+| Ghouls 'n Ghosts | Unplayable | BIOS just starts Alex Kidd instead |
 | Global Defense | Untested | |
 | Global Gladiators | Untested | |
-| Golden Axe | Untested | |
+| Golden Axe | Unplayable | BIOS just starts Alex Kidd instead |
 | Golden Axe Warrior | Untested | |
 | Golfamania | Untested | |
 | Golvellius: Valley of Doom | Untested | |
@@ -146,16 +146,16 @@ Note: Games have only been tested for a couple minutes each.
 | Indiana Jones and the Last Crusade: The Action Game | Untested | |
 | James Bond 007: The Duel | Untested | |
 | James "Buster" Douglas Knockout Boxing | Untested | |
-| James Pond 2: Codename RoboCod | Untested | |
+| James Pond 2: Codename RoboCod | Playable | |
 | Joe Montana Football | Untested | |
 | Jungle Book, The | Untested | |
 | Jurassic Park | Untested | |
 | Kenseiden | Untested | |
 | King's Quest: Quest for the Crown | Untested | |
-| Klax | Untested | |
+| Klax | Unplayable | Menu works, but no input when game starts |
 | Krusty's Fun House | Untested | |
 | Kung Fu Kid | Untested | |
-| Land of Illusion Starring Mickey Mouse | Untested | |
+| Land of Illusion Starring Mickey Mouse | Unplayable | Significant graphics corruption |
 | Laser Ghost | Untested | |
 | Legend of Illusion Starring Mickey Mouse | Untested | |
 | Lemmings | Untested | |
@@ -185,7 +185,7 @@ Note: Games have only been tested for a couple minutes each.
 | Mortal Kombat | Untested | |
 | Mortal Kombat II | Untested | |
 | Mortal Kombat 3 | Untested | |
-| Ms. Pac-Man | Untested | |
+| Ms. Pac-Man | Unplayable | Un-implemented instruction |
 | My Hero | Untested | |
 | My Hero | Untested | |
 | Nekyuu Kousien | Untested | |
@@ -198,7 +198,7 @@ Note: Games have only been tested for a couple minutes each.
 | OutRun | Untested | |
 | Out Run 3-D | Untested | |
 | Out Run Europa | Untested | |
-| Pac-Mania | Untested | |
+| Pac-Mania | Playable | |
 | Paperboy | Untested | |
 | Parlour Games | Untested | |
 | Pat Riley Basketball | Untested | |
@@ -221,7 +221,7 @@ Note: Games have only been tested for a couple minutes each.
 | Quartet | Untested | |
 | R-Type | Untested | |
 | R.C. Grand Prix | Untested | |
-| Rainbow Islands | Untested | |
+| Rainbow Islands | Unplayable | Un-implemented instruction |
 | Rambo: First Blood Part II | Untested | |
 | Rambo III | Untested | |
 | Rampage | Untested | |
@@ -231,7 +231,7 @@ Note: Games have only been tested for a couple minutes each.
 | Renegade | Untested | |
 | Ren Hoek and Stimpy: Quest for the Shaven Yak | Untested | |
 | Rescue Mission | Untested | |
-| Road Rash | Untested | |
+| Road Rash | Unplayable | Un-implemented instruction |
 | RoboCop 3 | Untested | |
 | RoboCop Versus The Terminator | Untested | |
 | Rocky | Untested | |
