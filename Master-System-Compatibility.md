@@ -160,7 +160,6 @@ Note: Games have only been tested for a couple minutes each.
 | Legend of Illusion Starring Mickey Mouse | Untested | |
 | Lemmings | Untested | |
 | Lemmings 2: The Tribe (prototype only) | Untested | |
-| 2014 | Untested | |
 | Line of Fire | Untested | |
 | Lion King, The | Untested | |
 | Lord of the Sword | Untested | |
