@@ -46,7 +46,7 @@ Note: Games have only been tested for a couple minutes each.
 | Bonkers Wax Up! | Untested | |
 | Bram Stoker's Dracula | Untested | |
 | Bread and Butter | Untested | |
-| Bubble Bobble | Untested | |
+| Bubble Bobble | Playable | Graphical glitches |
 | Buggy Run | Untested | |
 | California Games | Untested | |
 | California Games 2 | Untested | |
