@@ -13,7 +13,7 @@ Note: Games have only been tested for a couple minutes each.
 | Alex Kidd BMX Trial | Unplayable | Can't get past tile screen |
 | Alex Kidd: High-Tech World | Playable | Minor graphical glitches |
 | Alex Kidd in Miracle World | Playable | Leftmost black border on title screen is chopped off |
-| Alex Kidd in Shinobi World | Playable | Flipped sprites do not render correctly |
+| Alex Kidd in Shinobi World | Playable | |
 | Alex Kidd: The Lost Stars | Playable | Bad audio |
 | ALF | Unplayable | No collision detection |
 | Alien³ | Unplayable | Black screen |
@@ -46,14 +46,14 @@ Note: Games have only been tested for a couple minutes each.
 | Bonkers Wax Up! | Untested | |
 | Bram Stoker's Dracula | Untested | |
 | Bread and Butter | Untested | |
-| Bubble Bobble | Playable | Graphical glitches |
+| Bubble Bobble | Playable | |
 | Buggy Run | Playable | |
 | California Games | Unplayable | Un-implemented instruction + horrid sound |
 | California Games 2 | Untested | |
 | Captain Silver | Untested | |
 | Casino Games | Untested | |
 | Castelo Rá-Tim-Bum | Untested | |
-| Castle of Illusion Starring Mickey Mouse | Playable | Flipped sprites do not render correctly |
+| Castle of Illusion Starring Mickey Mouse | Playable | |
 | Champions of Europe | Untested | |
 | Championship Hockey | Untested | |
 | Chase H.Q. | Untested | |
@@ -262,7 +262,7 @@ Note: Games have only been tested for a couple minutes each.
 | Sonic Chaos | Playable | |
 | Sonic Edusoft | Untested | |
 | Sonic the Hedgehog Spinball | Untested | |
-| Sonic the Hedgehog | Playable | Corrupted graphics on the map screen |
+| Sonic the Hedgehog | Playable | |
 | Sonic the Hedgehog 2 | Unplayable | Jumps from the title screen straight to the game-over screen |
 | Sonic Triple Trouble | Untested | |
 | Space Gun | Untested | |
