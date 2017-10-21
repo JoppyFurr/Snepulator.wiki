@@ -7,7 +7,7 @@ Note: Games have only been tested for a couple minutes each.
 | Action Fighter | Playable | Graphical glitches |
 | Addams Family, The | Playable | |
 | Aerial Assault | Playable | |
-| After Burner | Unplayable | BIOS just starts Alex Kidd instead |
+| After Burner | Unplayable | Graphical glitches |
 | Air Rescue | Unplayable | Hits an un-implemented instruction when starting a game |
 | Disney's Aladdin | Unplayable | Hits an un-implemented instruction when starting a game |
 | Alex Kidd BMX Trial | Unplayable | Can't get past tile screen |
@@ -17,9 +17,9 @@ Note: Games have only been tested for a couple minutes each.
 | Alex Kidd: The Lost Stars | Playable | Bad audio |
 | ALF | Unplayable | No collision detection |
 | Alien³ | Unplayable | Black screen |
-| Alien Storm | Unplayable | BIOS just starts Alex Kidd instead |
-| Alien Syndrome | Unplayable | BIOS just starts Alex Kidd instead |
-| Altered Beast | Untested | BIOS just starts Alex Kidd instead |
+| Alien Storm | Unplayable | The first level works, but the game crashes in the store |
+| Alien Syndrome | Unplayable | Un-implemented instruction |
+| Altered Beast | Playable | Graphical glitches |
 | Andre Agassi Tennis | Playable | |
 | Arcade Smash Hits | Unplayable | Black screen |
 | Argos no Juujiken | Unplayable | BIOS just starts Alex Kidd instead |
@@ -115,10 +115,10 @@ Note: Games have only been tested for a couple minutes each.
 | George Foreman's KO Boxing | Untested | |
 | Ghost House | Untested | |
 | Ghostbusters | Untested | |
-| Ghouls 'n Ghosts | Unplayable | BIOS just starts Alex Kidd instead |
+| Ghouls 'n Ghosts | Playable | |
 | Global Defense | Untested | |
 | Global Gladiators | Untested | |
-| Golden Axe | Unplayable | BIOS just starts Alex Kidd instead |
+| Golden Axe | Playable | Game locks up when you run out of lives |
 | Golden Axe Warrior | Untested | |
 | Golfamania | Untested | |
 | Golvellius: Valley of Doom | Untested | |
