@@ -83,7 +83,7 @@ Note: Games have only been tested for a couple minutes each.
 | Double Dragon | Untested | |
 | Double Hawk | Untested | |
 | Dr. Hello | Untested | |
-| Dr. Robotnik's Mean Bean Machine | Unplayable | Significant graphical glitches |
+| Dr. Robotnik's Mean Bean Machine | Playable | |
 | Dragon: The Bruce Lee Story | Untested | |
 | Dragon Crystal | Untested | |
 | Dynamite Duke | Untested | |
