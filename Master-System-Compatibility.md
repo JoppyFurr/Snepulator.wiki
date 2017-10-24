@@ -266,7 +266,7 @@ Note: Games have only been tested for a couple minutes each.
 | Sonic the Hedgehog 2 | Unplayable | Jumps from the title screen straight to the game-over screen |
 | Sonic Triple Trouble | Untested | |
 | Space Gun | Untested | |
-| Space Harrier | Untested | |
+| Space Harrier | Playable | |
 | Space Harrier 3-D | Untested | |
 | Special Criminal Investigation | Untested | |
 | Speedball | Untested | |
