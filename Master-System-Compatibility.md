@@ -17,7 +17,7 @@ Note: Games have only been tested for a couple minutes each.
 | Alex Kidd: The Lost Stars | Playable | Bad audio |
 | ALF | Unplayable | No collision detection |
 | Alien³ | Unplayable | Black screen |
-| Alien Storm | Unplayable | The first level works, but the game crashes in the store |
+| Alien Storm | Playable | |
 | Alien Syndrome | Unplayable | Un-implemented instruction |
 | Altered Beast | Playable | Graphical glitches |
 | Andre Agassi Tennis | Playable | |
