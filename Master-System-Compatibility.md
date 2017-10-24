@@ -155,10 +155,10 @@ Note: Games have only been tested for a couple minutes each.
 | Klax | Unplayable | Menu works, but no input when game starts |
 | Krusty's Fun House | Untested | |
 | Kung Fu Kid | Untested | |
-| Land of Illusion Starring Mickey Mouse | Unplayable | Significant graphics corruption |
+| Land of Illusion Starring Mickey Mouse | Playable | |
 | Laser Ghost | Untested | |
 | Legend of Illusion Starring Mickey Mouse | Untested | |
-| Lemmings | Untested | |
+| Lemmings | Unplayable | The first few levels work, but then lemmings walk on the air |
 | Lemmings 2: The Tribe (prototype only) | Untested | |
 | Line of Fire | Untested | |
 | Lion King, The | Untested | |
