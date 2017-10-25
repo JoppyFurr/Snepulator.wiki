@@ -323,7 +323,7 @@ Note: Games have only been tested for a couple minutes each.
 | Wimbledon 2 | Untested | |
 | Winter Olympics: Lillehammer 94 | Untested | |
 | Wolfchild | Untested | |
-| Wonder Boy | Unplayable | Gravity doesn't work, character gets stuck in the sky |
+| Wonder Boy | Playable | |
 | Wonder Boy in Monster Land | Untested | |
 | Wonder Boy III: The Dragon's Trap | Playable | |
 | Wonder Boy in Monster World | Untested | |
