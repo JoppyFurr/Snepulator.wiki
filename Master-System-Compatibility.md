@@ -7,9 +7,9 @@ Note: Games have only been tested for a couple minutes each.
 | Action Fighter | Playable | Graphical glitches |
 | Addams Family, The | Playable | |
 | Aerial Assault | Playable | |
-| After Burner | Unplayable | Graphical glitches |
-| Air Rescue | Unplayable | Hits an un-implemented instruction when starting a game |
-| Disney's Aladdin | Unplayable | Hits an un-implemented instruction when starting a game |
+| After Burner | Playable | Sound glitches |
+| Air Rescue | Playable | |
+| Disney's Aladdin | Playable | |
 | Alex Kidd BMX Trial | Unplayable | Can't get past tile screen |
 | Alex Kidd: High-Tech World | Playable | Minor graphical glitches |
 | Alex Kidd in Miracle World | Playable | Leftmost black border on title screen is chopped off |
