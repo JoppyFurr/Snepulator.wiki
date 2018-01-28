@@ -158,7 +158,7 @@ Note: Games have only been tested for a couple minutes each.
 | Land of Illusion Starring Mickey Mouse | Playable | |
 | Laser Ghost | Untested | |
 | Legend of Illusion Starring Mickey Mouse | Untested | |
-| Lemmings | Unplayable | The first few levels work, but then lemmings walk on the air |
+| Lemmings | Playable | Samples sound a little harsh |
 | Lemmings 2: The Tribe (prototype only) | Untested | |
 | Line of Fire | Untested | |
 | Lion King, The | Untested | |
@@ -263,7 +263,7 @@ Note: Games have only been tested for a couple minutes each.
 | Sonic Edusoft | Untested | |
 | Sonic the Hedgehog Spinball | Untested | |
 | Sonic the Hedgehog | Playable | |
-| Sonic the Hedgehog 2 | Unplayable | Jumps from the title screen straight to the game-over screen |
+| Sonic the Hedgehog 2 | Playable | |
 | Sonic Triple Trouble | Untested | |
 | Space Gun | Untested | |
 | Space Harrier | Playable | |
