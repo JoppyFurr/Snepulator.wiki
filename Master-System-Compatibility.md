@@ -185,7 +185,7 @@ Note: Games have only been tested for a couple minutes each.
 | Mortal Kombat | Untested | |
 | Mortal Kombat II | Untested | |
 | Mortal Kombat 3 | Untested | |
-| Ms. Pac-Man | Unplayable | Un-implemented instruction |
+| Ms. Pac-Man | Playable | |
 | My Hero | Untested | |
 | My Hero | Untested | |
 | Nekyuu Kousien | Untested | |
