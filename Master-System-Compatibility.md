@@ -12,7 +12,7 @@ Note: Games have only been tested for a couple minutes each.
 | Disney's Aladdin | Playable | |
 | Alex Kidd BMX Trial | Unplayable | Can't get past tile screen |
 | Alex Kidd: High-Tech World | Playable | Minor graphical glitches |
-| Alex Kidd in Miracle World | Playable | Leftmost black border on title screen is chopped off |
+| Alex Kidd in Miracle World | Playable | |
 | Alex Kidd in Shinobi World | Playable | |
 | Alex Kidd: The Lost Stars | Playable | Bad audio |
 | ALF | Unplayable | No collision detection |
