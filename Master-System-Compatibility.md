@@ -21,7 +21,7 @@ Note: Games have only been tested for a couple minutes each.
 | Alien Syndrome | Unplayable | Un-implemented instruction |
 | Altered Beast | Playable | Graphical glitches |
 | Andre Agassi Tennis | Playable | |
-| Arcade Smash Hits | Unplayable | Black screen |
+| Arcade Smash Hits | Playable | |
 | Argos no Juujiken | Unplayable | BIOS just starts Alex Kidd instead |
 | Ariel the Little Mermaid | Playable | |
 | Assault City | Playable | No light-gun support |
