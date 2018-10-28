@@ -152,7 +152,7 @@ Note: Games have only been tested for a couple minutes each.
 | Jurassic Park | Untested | |
 | Kenseiden | Untested | |
 | King's Quest: Quest for the Crown | Untested | |
-| Klax | Unplayable | Menu works, but no input when game starts |
+| Klax | Playable | |
 | Krusty's Fun House | Untested | |
 | Kung Fu Kid | Untested | |
 | Land of Illusion Starring Mickey Mouse | Playable | |
