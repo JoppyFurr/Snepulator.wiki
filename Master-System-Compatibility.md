@@ -48,7 +48,7 @@ Note: Games have only been tested for a couple minutes each.
 | Bread and Butter | Untested | |
 | Bubble Bobble | Playable | |
 | Buggy Run | Playable | |
-| California Games | Unplayable | Un-implemented instruction + horrid sound |
+| California Games | Playable ||
 | California Games 2 | Untested | |
 | Captain Silver | Untested | |
 | Casino Games | Untested | |
