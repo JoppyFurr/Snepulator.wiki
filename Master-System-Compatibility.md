@@ -26,7 +26,7 @@ Note: Games have only been tested for a couple minutes each.
 | Ariel the Little Mermaid | Playable | |
 | Assault City | Playable | No light-gun support |
 | Asterix | Playable | |
-| Asterix and the Great Rescue | Unplayable | Mostly black screen with a few lit pixels |
+| Asterix and the Great Rescue | Unplayable | Un-implemented instruction - ex (sp),ix |
 | Asterix and the Secret Mission | Playable | |
 | Astro Warrior | Playable | |
 | Ayrton Senna's Super Monaco GP II | Untested | |
