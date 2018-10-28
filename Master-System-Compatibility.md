@@ -16,7 +16,7 @@ Note: Games have only been tested for a couple minutes each.
 | Alex Kidd in Shinobi World | Playable | |
 | Alex Kidd: The Lost Stars | Playable | Bad audio |
 | ALF | Unplayable | No collision detection |
-| Alien³ | Unplayable | Black screen |
+| Alien³ | Playable | Slight graphical glitches? Compare to real H/W |
 | Alien Storm | Playable | |
 | Alien Syndrome | Unplayable | Un-implemented instruction |
 | Altered Beast | Playable | Graphical glitches |
