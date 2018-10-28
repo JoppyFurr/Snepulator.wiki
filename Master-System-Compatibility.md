@@ -10,7 +10,7 @@ Note: Games have only been tested for a couple minutes each.
 | After Burner | Playable | Sound glitches |
 | Air Rescue | Playable | |
 | Disney's Aladdin | Playable | |
-| Alex Kidd BMX Trial | Unplayable | Can't get past tile screen |
+| Alex Kidd BMX Trial | Unplayable | Requires paddle-controller |
 | Alex Kidd: High-Tech World | Playable | Minor graphical glitches |
 | Alex Kidd in Miracle World | Playable | |
 | Alex Kidd in Shinobi World | Playable | |
